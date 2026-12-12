@@ -20,7 +20,7 @@ The robot's own flashlight is enabled with **F**. The original dark factory atmo
 |---|---|
 | ![Pipe board and time allowance](media/03-puzzle-board.jpg) | ![Glowing powered pipes](media/04-energy-flow.jpg) |
 
-[Watch the gameplay demo · 2 min 33 s](media/gameplay-demo.mp4) · [Watch the 14-second puzzle solution](media/puzzle-demo.mp4)
+[Watch the gameplay demo · 2 min 23 s](media/gameplay-demo.mp4) · [Watch the 14-second puzzle solution](media/puzzle-demo.mp4)
 
 Click pipe tiles to rotate them by **90°**, build an unbroken route from the **energy source to the target**, then press **Start Energy Flow** before the energy/time bar at the bottom expires. In this take, four rotations connect the route; power reaches the target and the camera returns to the robot with **76%** of the time allowance remaining.
 
